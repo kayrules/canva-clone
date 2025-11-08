@@ -1,6 +1,6 @@
 "use client";
 
-import { 
+import {
   LayoutTemplate,
   ImageIcon,
   Pencil,
@@ -8,6 +8,7 @@ import {
   Shapes,
   Sparkles,
   Type,
+  Sticker,
 } from "lucide-react";
 
 import { ActiveTool } from "@/features/editor/types";
@@ -36,6 +37,12 @@ export const Sidebar = ({
           label="Image"
           isActive={activeTool === "images"}
           onClick={() => onChangeActiveTool("images")}
+        />
+        <SidebarItem
+          icon={Sticker}
+          label="Graphics"
+          isActive={activeTool === "graphics"}
+          onClick={() => onChangeActiveTool("graphics")}
         />
         <SidebarItem
           icon={Type}

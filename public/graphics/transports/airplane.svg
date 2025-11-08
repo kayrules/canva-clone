@@ -1,0 +1,18 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Airplane -->
+  <g>
+    <!-- Body -->
+    <ellipse cx="100" cy="100" rx="60" ry="15" fill="#4a90e2"/>
+    <!-- Wings -->
+    <ellipse cx="100" cy="100" rx="90" ry="8" fill="#357abd"/>
+    <!-- Tail -->
+    <polygon points="40,95 40,105 20,105 20,100" fill="#357abd"/>
+    <polygon points="35,85 45,95 45,105 35,110" fill="#4a90e2"/>
+    <!-- Windows -->
+    <circle cx="120" cy="100" r="4" fill="#87ceeb"/>
+    <circle cx="130" cy="100" r="4" fill="#87ceeb"/>
+    <circle cx="140" cy="100" r="4" fill="#87ceeb"/>
+    <!-- Nose -->
+    <path d="M 160 100 L 175 98 L 175 102 Z" fill="#2c6ba6"/>
+  </g>
+</svg>

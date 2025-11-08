@@ -1,0 +1,31 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Cat -->
+  <g>
+    <!-- Body -->
+    <ellipse cx="100" cy="130" rx="40" ry="35" fill="#ff8c42"/>
+    <!-- Head -->
+    <circle cx="100" cy="80" r="35" fill="#ff8c42"/>
+    <!-- Ears -->
+    <polygon points="70,60 75,35 85,55" fill="#ff8c42"/>
+    <polygon points="130,60 125,35 115,55" fill="#ff8c42"/>
+    <polygon points="73,55 77,40 82,53" fill="#ffb380"/>
+    <polygon points="127,55 123,40 118,53" fill="#ffb380"/>
+    <!-- Eyes -->
+    <ellipse cx="88" cy="75" rx="6" ry="10" fill="#2c3e50"/>
+    <ellipse cx="112" cy="75" rx="6" ry="10" fill="#2c3e50"/>
+    <circle cx="89" cy="72" r="2" fill="white"/>
+    <circle cx="113" cy="72" r="2" fill="white"/>
+    <!-- Nose -->
+    <polygon points="100,85 95,90 105,90" fill="#e74c3c"/>
+    <!-- Mouth -->
+    <path d="M 100 90 Q 95 95 90 92" stroke="#2c3e50" stroke-width="2" fill="none"/>
+    <path d="M 100 90 Q 105 95 110 92" stroke="#2c3e50" stroke-width="2" fill="none"/>
+    <!-- Whiskers -->
+    <line x1="65" y1="75" x2="40" y2="70" stroke="#2c3e50" stroke-width="1.5"/>
+    <line x1="65" y1="82" x2="40" y2="85" stroke="#2c3e50" stroke-width="1.5"/>
+    <line x1="135" y1="75" x2="160" y2="70" stroke="#2c3e50" stroke-width="1.5"/>
+    <line x1="135" y1="82" x2="160" y2="85" stroke="#2c3e50" stroke-width="1.5"/>
+    <!-- Tail -->
+    <path d="M 60 130 Q 40 120 35 140 Q 30 160 40 165" stroke="#ff8c42" stroke-width="15" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

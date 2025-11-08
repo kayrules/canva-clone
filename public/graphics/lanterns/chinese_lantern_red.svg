@@ -1,0 +1,28 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Chinese Lantern -->
+  <defs>
+    <radialGradient id="lanternGradient">
+      <stop offset="0%" style="stop-color:#ff4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#cc0000;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  <g>
+    <!-- Top cap -->
+    <rect x="80" y="30" width="40" height="8" fill="#ffd700" rx="2"/>
+    <!-- Hanging string -->
+    <line x1="100" y1="20" x2="100" y2="30" stroke="#ffd700" stroke-width="2"/>
+    <!-- Lantern body -->
+    <ellipse cx="100" cy="45" rx="35" ry="8" fill="#ffd700"/>
+    <rect x="65" y="45" width="70" height="80" fill="url(#lanternGradient)" rx="35"/>
+    <ellipse cx="100" cy="125" rx="35" ry="8" fill="#cc0000"/>
+    <!-- Decorative lines -->
+    <line x1="65" y1="65" x2="135" y2="65" stroke="#ffd700" stroke-width="2"/>
+    <line x1="65" y1="85" x2="135" y2="85" stroke="#ffd700" stroke-width="2"/>
+    <line x1="65" y1="105" x2="135" y2="105" stroke="#ffd700" stroke-width="2"/>
+    <!-- Bottom tassel -->
+    <rect x="95" y="125" width="10" height="30" fill="#ffd700"/>
+    <circle cx="100" cy="160" r="8" fill="#ffd700"/>
+    <!-- Chinese character (simplified decoration) -->
+    <text x="100" y="90" font-size="30" fill="#ffd700" text-anchor="middle" font-weight="bold">福</text>
+  </g>
+</svg>
