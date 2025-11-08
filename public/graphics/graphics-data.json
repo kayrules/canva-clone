@@ -1,0 +1,354 @@
+{
+  "collections": [
+    {
+      "id": "flowers",
+      "name": "Flowers",
+      "description": "Beautiful flower graphics",
+      "graphics": [
+        {
+          "id": "flower_1",
+          "filename": "rose_red.png",
+          "name": "Red Rose",
+          "tags": ["flower", "rose", "red", "love", "romance", "valentine"],
+          "url": "/graphics/flowers/rose_red.png"
+        },
+        {
+          "id": "flower_2",
+          "filename": "sunflower.png",
+          "name": "Sunflower",
+          "tags": ["flower", "sunflower", "yellow", "summer", "nature"],
+          "url": "/graphics/flowers/sunflower.png"
+        },
+        {
+          "id": "flower_3",
+          "filename": "tulip_pink.png",
+          "name": "Pink Tulip",
+          "tags": ["flower", "tulip", "pink", "spring", "garden"],
+          "url": "/graphics/flowers/tulip_pink.png"
+        },
+        {
+          "id": "flower_4",
+          "filename": "daisy_white.png",
+          "name": "White Daisy",
+          "tags": ["flower", "daisy", "white", "simple", "nature"],
+          "url": "/graphics/flowers/daisy_white.png"
+        },
+        {
+          "id": "flower_5",
+          "filename": "lotus_purple.png",
+          "name": "Purple Lotus",
+          "tags": ["flower", "lotus", "purple", "zen", "meditation", "spiritual"],
+          "url": "/graphics/flowers/lotus_purple.png"
+        }
+      ]
+    },
+    {
+      "id": "lanterns",
+      "name": "Lanterns",
+      "description": "Festival and decorative lanterns",
+      "graphics": [
+        {
+          "id": "lantern_1",
+          "filename": "chinese_lantern_red.png",
+          "name": "Red Chinese Lantern",
+          "tags": ["lantern", "chinese", "red", "festival", "celebration", "asian"],
+          "url": "/graphics/lanterns/chinese_lantern_red.png"
+        },
+        {
+          "id": "lantern_2",
+          "filename": "paper_lantern_white.png",
+          "name": "White Paper Lantern",
+          "tags": ["lantern", "paper", "white", "decoration", "party"],
+          "url": "/graphics/lanterns/paper_lantern_white.png"
+        },
+        {
+          "id": "lantern_3",
+          "filename": "sky_lantern.png",
+          "name": "Sky Lantern",
+          "tags": ["lantern", "sky", "floating", "wish", "festival"],
+          "url": "/graphics/lanterns/sky_lantern.png"
+        },
+        {
+          "id": "lantern_4",
+          "filename": "japanese_lantern.png",
+          "name": "Japanese Lantern",
+          "tags": ["lantern", "japanese", "traditional", "asian", "decoration"],
+          "url": "/graphics/lanterns/japanese_lantern.png"
+        }
+      ]
+    },
+    {
+      "id": "stars",
+      "name": "Stars",
+      "description": "Star shapes and celestial graphics",
+      "graphics": [
+        {
+          "id": "star_1",
+          "filename": "star_yellow.png",
+          "name": "Yellow Star",
+          "tags": ["star", "yellow", "gold", "shine", "bright", "award"],
+          "url": "/graphics/stars/star_yellow.png"
+        },
+        {
+          "id": "star_2",
+          "filename": "star_sparkle.png",
+          "name": "Sparkle Star",
+          "tags": ["star", "sparkle", "glitter", "shine", "magic"],
+          "url": "/graphics/stars/star_sparkle.png"
+        },
+        {
+          "id": "star_3",
+          "filename": "shooting_star.png",
+          "name": "Shooting Star",
+          "tags": ["star", "shooting", "comet", "wish", "night", "sky"],
+          "url": "/graphics/stars/shooting_star.png"
+        },
+        {
+          "id": "star_4",
+          "filename": "star_blue.png",
+          "name": "Blue Star",
+          "tags": ["star", "blue", "night", "sky", "celestial"],
+          "url": "/graphics/stars/star_blue.png"
+        },
+        {
+          "id": "star_5",
+          "filename": "star_outline.png",
+          "name": "Star Outline",
+          "tags": ["star", "outline", "simple", "minimal", "line"],
+          "url": "/graphics/stars/star_outline.png"
+        }
+      ]
+    },
+    {
+      "id": "transports",
+      "name": "Transports",
+      "description": "Vehicles and transportation graphics",
+      "graphics": [
+        {
+          "id": "transport_1",
+          "filename": "car_red.png",
+          "name": "Red Car",
+          "tags": ["transport", "car", "vehicle", "red", "automobile", "drive"],
+          "url": "/graphics/transports/car_red.png"
+        },
+        {
+          "id": "transport_2",
+          "filename": "airplane.png",
+          "name": "Airplane",
+          "tags": ["transport", "airplane", "plane", "flight", "travel", "aviation"],
+          "url": "/graphics/transports/airplane.png"
+        },
+        {
+          "id": "transport_3",
+          "filename": "bicycle.png",
+          "name": "Bicycle",
+          "tags": ["transport", "bicycle", "bike", "cycle", "eco", "sport"],
+          "url": "/graphics/transports/bicycle.png"
+        },
+        {
+          "id": "transport_4",
+          "filename": "ship.png",
+          "name": "Ship",
+          "tags": ["transport", "ship", "boat", "sea", "ocean", "sailing"],
+          "url": "/graphics/transports/ship.png"
+        },
+        {
+          "id": "transport_5",
+          "filename": "train.png",
+          "name": "Train",
+          "tags": ["transport", "train", "railway", "locomotive", "travel"],
+          "url": "/graphics/transports/train.png"
+        },
+        {
+          "id": "transport_6",
+          "filename": "bus.png",
+          "name": "Bus",
+          "tags": ["transport", "bus", "public", "transit", "travel"],
+          "url": "/graphics/transports/bus.png"
+        }
+      ]
+    },
+    {
+      "id": "foods",
+      "name": "Foods",
+      "description": "Food and beverage graphics",
+      "graphics": [
+        {
+          "id": "food_1",
+          "filename": "pizza.png",
+          "name": "Pizza",
+          "tags": ["food", "pizza", "italian", "cheese", "fast food"],
+          "url": "/graphics/foods/pizza.png"
+        },
+        {
+          "id": "food_2",
+          "filename": "burger.png",
+          "name": "Burger",
+          "tags": ["food", "burger", "hamburger", "fast food", "american"],
+          "url": "/graphics/foods/burger.png"
+        },
+        {
+          "id": "food_3",
+          "filename": "sushi.png",
+          "name": "Sushi",
+          "tags": ["food", "sushi", "japanese", "seafood", "asian"],
+          "url": "/graphics/foods/sushi.png"
+        },
+        {
+          "id": "food_4",
+          "filename": "ice_cream.png",
+          "name": "Ice Cream",
+          "tags": ["food", "ice cream", "dessert", "sweet", "cold", "summer"],
+          "url": "/graphics/foods/ice_cream.png"
+        },
+        {
+          "id": "food_5",
+          "filename": "coffee.png",
+          "name": "Coffee",
+          "tags": ["food", "coffee", "drink", "beverage", "cafe", "hot"],
+          "url": "/graphics/foods/coffee.png"
+        },
+        {
+          "id": "food_6",
+          "filename": "cupcake.png",
+          "name": "Cupcake",
+          "tags": ["food", "cupcake", "dessert", "sweet", "cake", "bakery"],
+          "url": "/graphics/foods/cupcake.png"
+        },
+        {
+          "id": "food_7",
+          "filename": "apple.png",
+          "name": "Apple",
+          "tags": ["food", "apple", "fruit", "healthy", "red", "fresh"],
+          "url": "/graphics/foods/apple.png"
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "description": "Nature and outdoor elements",
+      "graphics": [
+        {
+          "id": "nature_1",
+          "filename": "tree.png",
+          "name": "Tree",
+          "tags": ["nature", "tree", "plant", "green", "forest", "environment"],
+          "url": "/graphics/nature/tree.png"
+        },
+        {
+          "id": "nature_2",
+          "filename": "cloud.png",
+          "name": "Cloud",
+          "tags": ["nature", "cloud", "sky", "weather", "white"],
+          "url": "/graphics/nature/cloud.png"
+        },
+        {
+          "id": "nature_3",
+          "filename": "sun.png",
+          "name": "Sun",
+          "tags": ["nature", "sun", "sunshine", "bright", "yellow", "day"],
+          "url": "/graphics/nature/sun.png"
+        },
+        {
+          "id": "nature_4",
+          "filename": "moon.png",
+          "name": "Moon",
+          "tags": ["nature", "moon", "night", "crescent", "celestial"],
+          "url": "/graphics/nature/moon.png"
+        },
+        {
+          "id": "nature_5",
+          "filename": "rainbow.png",
+          "name": "Rainbow",
+          "tags": ["nature", "rainbow", "colorful", "weather", "arc"],
+          "url": "/graphics/nature/rainbow.png"
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "name": "Animals",
+      "description": "Cute animal graphics",
+      "graphics": [
+        {
+          "id": "animal_1",
+          "filename": "cat.png",
+          "name": "Cat",
+          "tags": ["animal", "cat", "pet", "feline", "cute", "kitten"],
+          "url": "/graphics/animals/cat.png"
+        },
+        {
+          "id": "animal_2",
+          "filename": "dog.png",
+          "name": "Dog",
+          "tags": ["animal", "dog", "pet", "puppy", "cute", "canine"],
+          "url": "/graphics/animals/dog.png"
+        },
+        {
+          "id": "animal_3",
+          "filename": "butterfly.png",
+          "name": "Butterfly",
+          "tags": ["animal", "butterfly", "insect", "colorful", "nature", "wings"],
+          "url": "/graphics/animals/butterfly.png"
+        },
+        {
+          "id": "animal_4",
+          "filename": "bird.png",
+          "name": "Bird",
+          "tags": ["animal", "bird", "flying", "wings", "nature"],
+          "url": "/graphics/animals/bird.png"
+        },
+        {
+          "id": "animal_5",
+          "filename": "fish.png",
+          "name": "Fish",
+          "tags": ["animal", "fish", "sea", "ocean", "water", "aquatic"],
+          "url": "/graphics/animals/fish.png"
+        }
+      ]
+    },
+    {
+      "id": "celebrations",
+      "name": "Celebrations",
+      "description": "Party and celebration graphics",
+      "graphics": [
+        {
+          "id": "celebration_1",
+          "filename": "balloon.png",
+          "name": "Balloon",
+          "tags": ["celebration", "balloon", "party", "birthday", "colorful"],
+          "url": "/graphics/celebrations/balloon.png"
+        },
+        {
+          "id": "celebration_2",
+          "filename": "gift.png",
+          "name": "Gift Box",
+          "tags": ["celebration", "gift", "present", "birthday", "surprise", "box"],
+          "url": "/graphics/celebrations/gift.png"
+        },
+        {
+          "id": "celebration_3",
+          "filename": "confetti.png",
+          "name": "Confetti",
+          "tags": ["celebration", "confetti", "party", "colorful", "festive"],
+          "url": "/graphics/celebrations/confetti.png"
+        },
+        {
+          "id": "celebration_4",
+          "filename": "birthday_cake.png",
+          "name": "Birthday Cake",
+          "tags": ["celebration", "cake", "birthday", "candles", "party", "dessert"],
+          "url": "/graphics/celebrations/birthday_cake.png"
+        },
+        {
+          "id": "celebration_5",
+          "filename": "fireworks.png",
+          "name": "Fireworks",
+          "tags": ["celebration", "fireworks", "party", "new year", "colorful", "explosion"],
+          "url": "/graphics/celebrations/fireworks.png"
+        }
+      ]
+    }
+  ]
+}

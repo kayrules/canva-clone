@@ -1,0 +1,17 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Red Rose -->
+  <g>
+    <!-- Stem -->
+    <rect x="95" y="80" width="10" height="100" fill="#2d5016" rx="5"/>
+    <!-- Leaves -->
+    <ellipse cx="75" cy="120" rx="25" ry="15" fill="#4a7c2c" transform="rotate(-45 75 120)"/>
+    <ellipse cx="125" cy="140" rx="25" ry="15" fill="#4a7c2c" transform="rotate(45 125 140)"/>
+    <!-- Rose petals -->
+    <circle cx="100" cy="70" r="35" fill="#dc143c"/>
+    <circle cx="80" cy="65" r="25" fill="#c41230"/>
+    <circle cx="120" cy="65" r="25" fill="#c41230"/>
+    <circle cx="90" cy="50" r="20" fill="#ff1744"/>
+    <circle cx="110" cy="50" r="20" fill="#ff1744"/>
+    <circle cx="100" cy="45" r="18" fill="#ff5252"/>
+  </g>
+</svg>
